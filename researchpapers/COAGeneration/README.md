@@ -10,11 +10,12 @@ COAGeneration studies adversarial course-of-action generation using game-theoret
 - YouTube presentation: [Placeholder](https://www.youtube.com/watch?v=PLACEHOLDER)
 - Blog post: [Placeholder](https://anote.ai/blog/PLACEHOLDER)
 - Medium blog: [Placeholder](https://medium.com/@anote-ai/PLACEHOLDER)
-- Paper: [paper-dai.pdf](https://github.com/anote-ai/Research-COAGeneration/blob/main/papers/meta-routing/dai2026/DAI.pdf)
+- Paper: [paper-dai.pdf](https://github.com/anote-ai/Research-COAGeneration/blob/main/papers/coa/dai2026/DAI.pdf)
+- DAI paper submission: [papers/coa/dai2026](https://github.com/anote-ai/Research-COAGeneration/tree/main/papers/coa/dai2026)
 
 ## AAAI 2027
 
 - YouTube presentation: [Placeholder](https://www.youtube.com/watch?v=PLACEHOLDER)
 - Blog post: [Placeholder](https://anote.ai/blog/PLACEHOLDER)
 - Medium blog: [Placeholder](https://medium.com/@anote-ai/PLACEHOLDER)
-- Paper: [paper-aaai.pdf](https://github.com/anote-ai/Research-COAGeneration/blob/main/papers/meta-routing/aaai2027/submission/AAAI27_Anonymous.pdf)
+- Paper: [paper-aaai.pdf](https://github.com/anote-ai/Research-COAGeneration/blob/main/papers/coa/aaai2027/submission/AAAI27_COA_Anonymous.pdf)

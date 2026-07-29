@@ -35,19 +35,18 @@ This table reflects the current paper-level organization from the fellowship mat
 | # | Paper | Repo | Fellow(s) | Track | Owner | Target Venue(s) |
 |---|---|---|---|---|---|---|
 | 1 | EnterpriseBench: Do Syntactic Tool-Calling Benchmarks Predict Deployment Trustworthiness? | [research-enterprisebench](https://github.com/anote-ai/research-enterprisebench) | Aye Oyemami | T1a AgenticEval | Spurthi | DAI 2026 Industry Track + AAAI 2027 |
-| 2 | Intent Specification as a First-Class Evaluation Object for Tool-Calling Agents | [research-intentspecification](https://github.com/anote-ai/research-intentspecification) | Susana Haing | T1a AgenticEval | Spurthi | EACL 2027 Industry Track + AAAI 2027 (reach) |
+| 2 | DevIntent: How Much Does LLM-Generated Code Violate Developer Intent? | [research-intentspecification](https://github.com/anote-ai/research-intentspecification) | Susana Haing | T1a AgenticEval | Spurthi | EACL 2027 Industry Track + AAAI 2027 (reach) |
 | 3 | EnterpriseSynth: Agentic SFT + Eval Data from API Schemas Without Live Execution | [research-enterprisesynth](https://github.com/anote-ai/research-enterprisesynth), [Research-Enterprise-Synth-API](https://github.com/anote-ai/Research-Enterprise-Synth-API) | Rashmi Thimmaraju | T1b EnterpriseSynth | Spurthi | MLinPL 2026 + AAAI 2027 |
 | 4 | RetrievalBench: Cross-Domain Ablation of RAG Techniques over Structured Documents | [research-retrievalbench](https://github.com/anote-ai/research-retrievalbench) | Hannah Liang, Zirui Han | T5 RetrievalBench | Spurthi | EMNLP AKBC + AAAI 2027 |
 | 5 | Financial Document Retrieval: Controlled Ablation of Chunking, Reranking & Metadata | [research-financialdocumentretrieval](https://github.com/anote-ai/research-financialdocumentretrieval) | Elaine Hong, Ebuka Chidubem Uzoama | T5 RetrievalBench | Spurthi | EMNLP FinNLP |
 | 6 | Which RAG Techniques Generalize? Legal Contract Retrieval over CUAD | [research-raggeneralization](https://github.com/anote-ai/research-raggeneralization) | Sindhu Shetty | T5 RetrievalBench | Spurthi | EMNLP NLLP |
-| 7 | Does Document Structure Predict Metadata-Annotation Value in RAG? | [research-metadataannotation](https://github.com/anote-ai/research-metadataannotation) | Victoria Piroian | T5 RetrievalBench | Spurthi | ENCODE 2026 |
 | 8 | Failure Propagation in Agentic RAG Pipelines: A Diagnostic Benchmark | [research-agenticrag](https://github.com/anote-ai/research-agenticrag) | Lauren Pothuru | T4 RAG Failure | Spurthi | EMNLP ORACLE |
 | 9 | AnnotateBench: How Much Labeled Data Do Annotation Strategies Need Across NLP Tasks? | [research-annotatebench](https://github.com/anote-ai/research-annotatebench) | Aitong Zhang | T2a AnnotateBench | Spurthi | JDSE 2026 |
 | 10 | AnoteCodeBench: Benchmarking Enterprise Code-Generation Agents vs. Claude Code & Codex | [research-codebench](https://github.com/anote-ai/research-codebench) | Sharon Zheng, Bryant Jiang | T6 CodeEval | Natan | DAI 2026 Industry Track + AAAI 2027 |
 | 11 | Orchestrate-Bench: Learning to Choose Tasks, Tools & Code Execution in Multi-Agent Systems | [research-orchestratebench](https://github.com/anote-ai/research-orchestratebench) | Yidian Chen, Yingzi Gu | T7 Orchestration | Natan | DAI 2026 Industry Track / EMNLP ORACLE + AAAI 2027 |
-| 12 | Adversarial Course-of-Action Generation: Game-Theoretic Multi-Agent Algorithms for MEF & GBC | [research-coageneration](https://github.com/anote-ai/research-coageneration) | Arun Kanhai, Alina Kapanova | T8 GameTheory | Natan | DAI 2026 Industry Track + AAAI 2027 |
+| 12 | MetaRoute-Bench: Evaluating Meta-Decision Policies for Agentic Workflows | [research-coageneration](https://github.com/anote-ai/research-coageneration) | Arun Kanhai, Alina Kapanova | T8 GameTheory | Natan | DAI 2026 Industry Track + AAAI 2027 |
 | 14 | Posture & Sustainment Optimization: Where to Place and How to Sustain Assets (DASH-5) | [research-postureandsustainmentoptimization](https://github.com/anote-ai/research-postureandsustainmentoptimization) | Amelie Norris, Alyssa Lee | T10 OptDecision | Natan | SAM.gov RFP (DASH-5) |
-| 15 | Recursive Self Improvement | TBD | Natan Vidra | TBD | Natan | TBD |
+| 15 | Adversarial Course-of-Action Generation: Game-Theoretic Multi-Agent Algorithms for COA matching & COA generation | [research-coageneration](https://github.com/anote-ai/research-coageneration) | Arun Kanhai, Alina Kapanova | T8 GameTheory | Natan | DAI 2026 Industry Track + AAAI 2027 |
 
 ---
 
@@ -61,14 +60,13 @@ Paper coordination folders under [`researchpapers/`](./researchpapers/) now use 
 - [`researchpapers/RetrievalBench/`](./researchpapers/RetrievalBench/)
 - [`researchpapers/FinancialDocumentRetrieval/`](./researchpapers/FinancialDocumentRetrieval/)
 - [`researchpapers/RAGGeneralization/`](./researchpapers/RAGGeneralization/)
-- [`researchpapers/MetadataAnnotation/`](./researchpapers/MetadataAnnotation/)
 - [`researchpapers/AgenticRAG/`](./researchpapers/AgenticRAG/)
 - [`researchpapers/AnnotateBench/`](./researchpapers/AnnotateBench/)
 - [`researchpapers/CodeBench/`](./researchpapers/CodeBench/)
 - [`researchpapers/OrchestrateBench/`](./researchpapers/OrchestrateBench/)
+- [`researchpapers/MetaRouteBench/`](./researchpapers/MetaRouteBench/)
 - [`researchpapers/COAGeneration/`](./researchpapers/COAGeneration/)
 - [`researchpapers/PostureAndSustainmentOptimization/`](./researchpapers/PostureAndSustainmentOptimization/)
-- [`researchpapers/RecursiveSelfImprovement/`](./researchpapers/RecursiveSelfImprovement/)
 
 Historical starter drafts that are not in the current paper table are also kept under title slugs:
 
@@ -91,14 +89,13 @@ Research/
 │   ├── RetrievalBench/
 │   ├── FinancialDocumentRetrieval/
 │   ├── RAGGeneralization/
-│   ├── MetadataAnnotation/
 │   ├── AgenticRAG/
 │   ├── AnnotateBench/
 │   ├── CodeBench/
 │   ├── OrchestrateBench/
+│   ├── MetaRouteBench/
 │   ├── COAGeneration/
 │   ├── PostureAndSustainmentOptimization/
-│   ├── RecursiveSelfImprovement/
 │   ├── AgenticEval/                # Historical starter topic
 │   ├── AnnotateROI/                # Historical starter topic
 │   ├── HumanAITeaming/             # Historical starter topic
