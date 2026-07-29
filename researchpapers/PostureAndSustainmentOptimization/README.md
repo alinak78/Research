@@ -4,5 +4,7 @@ This project frames asset placement, sustainment, and replenishment as an optimi
 
 - GitHub: [research-postureandsustainmentoptimization](https://github.com/anote-ai/research-postureandsustainmentoptimization)
 - YouTube presentation: [Placeholder](https://www.youtube.com/watch?v=PLACEHOLDER)
+- Blog post: [Placeholder](https://anote.ai/blog/PLACEHOLDER)
+- Medium blog: [Placeholder](https://medium.com/@anote-ai/PLACEHOLDER)
 - Paper: [paper.pdf](./paper.pdf)
 - Release packet: [PostureAndSustainmentOptimization.md](../../researchops/papers/PostureAndSustainmentOptimization.md)

@@ -4,5 +4,7 @@ Orchestrate-Bench evaluates the meta-decision layer of multi-agent systems: task
 
 - GitHub: [research-orchestratebench](https://github.com/anote-ai/research-orchestratebench)
 - YouTube presentation: [Placeholder](https://www.youtube.com/watch?v=PLACEHOLDER)
-- Paper: [paper.pdf](./paper.pdf)
+- Blog post: [Placeholder](https://anote.ai/blog/PLACEHOLDER)
+- Medium blog: [Placeholder](https://medium.com/@anote-ai/PLACEHOLDER)
+- Paper: [paper.pdf](https://github.com/anote-ai/Research-OrchestrateBench/blob/main/paper/main.pdf)
 - Release packet: [OrchestrateBench.md](../../researchops/papers/OrchestrateBench.md)

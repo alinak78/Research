@@ -4,5 +4,7 @@ This paper asks whether retrieval techniques that work in one domain transfer to
 
 - GitHub: [research-raggeneralization](https://github.com/anote-ai/research-raggeneralization)
 - YouTube presentation: [Placeholder](https://www.youtube.com/watch?v=PLACEHOLDER)
-- Paper: [paper.pdf](./paper.pdf)
+- Blog post: [Placeholder](https://anote.ai/blog/PLACEHOLDER)
+- Medium blog: [Placeholder](https://medium.com/@anote-ai/PLACEHOLDER)
+- Paper: [paper.pdf](https://github.com/anote-ai/Research-RAGGeneralization/blob/main/Cross-Lingual%20Legal%20Access%20for%20Tulu-%20ComprehensionWithout%20RAG%2C%20and%20RAG-Induced%20Knowledge%20Conflict.pdf)
 - Release packet: [RAGGeneralization.md](../../researchops/papers/RAGGeneralization.md)
